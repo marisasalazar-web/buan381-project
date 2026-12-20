@@ -1,0 +1,8 @@
+hospital raw rows: 101766
+after keeping first encounter per patient: 71518
+dropped gender Unknown/Invalid: 3
+kept Emergency/Urgent and Elective admissions only: dropped 8062
+hospital final subsample: 2000 rows (seed 381)
+cdc raw rows: 253680; duplicate rows kept (no respondent ID): 24206
+dropped BMI > 60 (implausible/outlier): 805
+cdc final subsample: 2000 rows (seed 381)
